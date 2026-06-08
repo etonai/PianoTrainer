@@ -1,0 +1,48 @@
+# Built output - covers root and all module build dirs (e.g. app/build/)
+build/
+
+# Gradle
+.gradle/
+
+# Local SDK path and signing config - machine-specific, never commit
+local.properties
+
+# Keystore and signing files - sensitive, never commit
+*.keystore
+*.jks
+
+# Android build artifacts
+*.apk
+*.aab
+*.aar
+*.ap_
+
+# JVM
+*.class
+*.dex
+
+# Heap dumps
+*.hprof
+
+# Log files
+*.log
+
+# Android Studio / IntelliJ
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/gradle.xml
+
+# Android Studio captures (profiler output)
+captures/
+
+# External native build
+.externalNativeBuild/
+.cxx/
+
+# macOS
+.DS_Store
